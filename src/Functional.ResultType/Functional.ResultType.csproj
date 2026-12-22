@@ -11,6 +11,12 @@
         <PackageLicenseExpression>MIT</PackageLicenseExpression>
         <Authors>Ricardo Tondello</Authors>
         <PackageIcon>rt.png</PackageIcon>
+        <PackageProjectUrl>https://github.com/ricardotondello/Functional.ResultType</PackageProjectUrl>
+        <PackageTags>result;result-type;result-pattern;error-handling;functional;railway-oriented-programming;async</PackageTags>
+
+        <!-- Ship the XML documentation so that IntelliSense shows it -->
+        <GenerateDocumentationFile>true</GenerateDocumentationFile>
+
         <RootNamespace>Functional.ResultType</RootNamespace>
         <RestorePackagesWithLockFile>true</RestorePackagesWithLockFile>
         <!-- Enable symbols for debugging -->
